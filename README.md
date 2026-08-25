@@ -5,8 +5,8 @@ Personal notes taken while listening to Andrew Ng's Machine Learning Specializat
 Structure
 
 Each file covers a single topic or lecture and follows the same format:
-Core concepts explained in plain language
-Key formulas, properly typeset
+Core concepts explained in plain language,
+Key formulas, properly typeset,
 A Key Takeaways section at the end
 
 License
